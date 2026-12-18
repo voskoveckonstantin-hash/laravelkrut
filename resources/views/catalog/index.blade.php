@@ -8,8 +8,8 @@
     </div>
     <div class="col-md-4">
         <select name="sort" class="form-select">
-            <option value="full_name" @selected($sort === 'full_name')>По ФИО</option>
-            <option value="birth_date" @selected($sort === 'birth_date')>По дате рождения</option>
+            <option value="full_name" @selected($sort === 'full_name')>По Ф И О</option>
+            <option value="birth_date" @selected($sort === 'birth_date')>По дате рождениия</option>
             <option value="average_score" @selected($sort === 'average_score')>По среднему баллу</option>
         </select>
     </div>
