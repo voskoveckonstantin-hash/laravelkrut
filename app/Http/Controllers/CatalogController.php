@@ -6,17 +6,17 @@ use Illuminate\Http\Request;
 
 class CatalogController extends Controller
 {
-    // Временный массив: в ЛПР №19 его заменит база данных.
+    
     private function pupils(): array
     {
         return [
-            ['id' => 1, 'code' => 'PUP-001', 'full_name' => 'Алиев Тимур', 'birth_date' => '2010-03-14', 'email' => 'timur.aliev@example.com', 'average_score' => 4.6, 'has_benefit' => false, 'school_class' => '9А'],
-            ['id' => 2, 'code' => 'PUP-002', 'full_name' => 'Иванова Алина', 'birth_date' => '2010-07-22', 'email' => 'alina.ivanova@example.com', 'average_score' => 4.9, 'has_benefit' => true, 'school_class' => '9А'],
-            ['id' => 3, 'code' => 'PUP-003', 'full_name' => 'Сериков Данияр', 'birth_date' => '2010-11-05', 'email' => 'daniyar.serikov@example.com', 'average_score' => 4.1, 'has_benefit' => false, 'school_class' => '9Б'],
-            ['id' => 4, 'code' => 'PUP-004', 'full_name' => 'Ким София', 'birth_date' => '2010-01-19', 'email' => 'sofia.kim@example.com', 'average_score' => 4.8, 'has_benefit' => false, 'school_class' => '9Б'],
-            ['id' => 5, 'code' => 'PUP-005', 'full_name' => 'Нуртаев Арман', 'birth_date' => '2009-05-30', 'email' => 'arman.nurtaev@example.com', 'average_score' => 3.9, 'has_benefit' => true, 'school_class' => '10А'],
-            ['id' => 6, 'code' => 'PUP-006', 'full_name' => 'Петрова Мария', 'birth_date' => '2009-09-12', 'email' => 'maria.petrova@example.com', 'average_score' => 4.7, 'has_benefit' => false, 'school_class' => '10А'],
-            ['id' => 7, 'code' => 'PUP-007', 'full_name' => 'Ахметов Ерасыл', 'birth_date' => '2009-12-03', 'email' => 'yerassyl.akhmetov@example.com', 'average_score' => 4.3, 'has_benefit' => false, 'school_class' => '10Б'],
+            ['id' => 1, 'code' => 'PUP-001', 'full_name' => 'Семенов Тимур', 'birth_date' => '2010-03-14', 'email' => '123123@example.com', 'average_score' => 4.6, 'has_benefit' => false, 'school_class' => '9А'],
+            ['id' => 2, 'code' => 'PUP-002', 'full_name' => 'Карелов Радмир', 'birth_date' => '2010-07-22', 'email' => '123123@example.com', 'average_score' => 4.9, 'has_benefit' => true, 'school_class' => '9А'],
+            ['id' => 3, 'code' => 'PUP-003', 'full_name' => 'Чефранов Артём', 'birth_date' => '2010-11-05', 'email' => '123123@example.com', 'average_score' => 4.1, 'has_benefit' => false, 'school_class' => '9Б'],
+            ['id' => 4, 'code' => 'PUP-004', 'full_name' => 'Сальников Никита', 'birth_date' => '2010-01-19', 'email' => '123123@example.com', 'average_score' => 4.8, 'has_benefit' => false, 'school_class' => '9Б'],
+            ['id' => 5, 'code' => 'PUP-005', 'full_name' => 'Есембеков Айдар', 'birth_date' => '2009-05-30', 'email' => '123123@example.com', 'average_score' => 3.9, 'has_benefit' => true, 'school_class' => '10А'],
+            ['id' => 6, 'code' => 'PUP-006', 'full_name' => 'Волков Кирилл', 'birth_date' => '2009-09-12', 'email' => '123123@example.com', 'average_score' => 4.7, 'has_benefit' => false, 'school_class' => '10А'],
+            ['id' => 7, 'code' => 'PUP-007', 'full_name' => 'Темирбек Ахат', 'birth_date' => '2009-12-03', 'email' => '123123@example.com', 'average_score' => 4.3, 'has_benefit' => false, 'school_class' => '10Б'],
         ];
     }
 
